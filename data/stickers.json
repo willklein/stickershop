@@ -1,0 +1,82 @@
+[
+  {
+    "id": "js-001",
+    "name": "JavaScript Sticker",
+    "description": "Official JavaScript logo sticker. Perfect for laptops, water bottles, and more!",
+    "price": 3.99,
+    "image": "/logos/javascript.svg",
+    "category": "language"
+  },
+  {
+    "id": "ts-001",
+    "name": "TypeScript Sticker",
+    "description": "TypeScript logo sticker with the iconic blue background. Show your love for type safety!",
+    "price": 3.99,
+    "image": "/logos/typescript.svg",
+    "category": "language"
+  },
+  {
+    "id": "py-001",
+    "name": "Python Sticker",
+    "description": "Classic Python logo sticker featuring the intertwined snakes. A must-have for Python developers!",
+    "price": 3.99,
+    "image": "/logos/python.svg",
+    "category": "language"
+  },
+  {
+    "id": "react-001",
+    "name": "React Sticker",
+    "description": "React logo sticker with the atomic structure design. Perfect for React enthusiasts!",
+    "price": 3.99,
+    "image": "/logos/react.svg",
+    "category": "framework"
+  },
+  {
+    "id": "rust-001",
+    "name": "Rust Sticker",
+    "description": "Rust programming language logo sticker. Built for speed and memory safety!",
+    "price": 3.99,
+    "image": "/logos/rust.svg",
+    "category": "language"
+  },
+  {
+    "id": "go-001",
+    "name": "Go Sticker",
+    "description": "Go (Golang) logo sticker. Simple, fast, and reliable!",
+    "price": 3.99,
+    "image": "/logos/go.svg",
+    "category": "language"
+  },
+  {
+    "id": "node-001",
+    "name": "Node.js Sticker",
+    "description": "Node.js logo sticker in classic green. JavaScript everywhere!",
+    "price": 3.99,
+    "image": "/logos/nodejs.svg",
+    "category": "runtime"
+  },
+  {
+    "id": "vue-001",
+    "name": "Vue.js Sticker",
+    "description": "Vue.js logo sticker featuring the distinctive V design. Progressive JavaScript framework!",
+    "price": 3.99,
+    "image": "/logos/vue.svg",
+    "category": "framework"
+  },
+  {
+    "id": "ruby-001",
+    "name": "Ruby Sticker",
+    "description": "Ruby programming language logo sticker with the iconic gem design!",
+    "price": 3.99,
+    "image": "/logos/ruby.svg",
+    "category": "language"
+  },
+  {
+    "id": "swift-001",
+    "name": "Swift Sticker",
+    "description": "Swift programming language logo sticker. Modern, fast, and safe!",
+    "price": 3.99,
+    "image": "/logos/swift.svg",
+    "category": "language"
+  }
+]

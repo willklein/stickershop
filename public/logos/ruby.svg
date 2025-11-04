@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 255">
+  <defs>
+    <linearGradient id="ruby-a" x1="84.75%" x2="58.254%" y1="111.399%" y2="64.584%">
+      <stop offset="0%" stop-color="#FB7655"/>
+      <stop offset="41%" stop-color="#E42B1E"/>
+      <stop offset="99%" stop-color="#900"/>
+      <stop offset="100%" stop-color="#900"/>
+    </linearGradient>
+  </defs>
+  <path fill="#CC342D" d="M197.467 167.764l-145.52 86.41 188.422-12.787L254.88 51.393z"/>
+  <path fill="#CC342D" d="M240.677 241.257L224.482 129.48l-44.113 58.25z"/>
+  <path fill="#CC342D" d="M240.896 241.257l-118.646-9.313-69.674 21.986z"/>
+  <path fill="#CC342D" d="M52.744 253.955l29.64-97.1L17.16 170.8z"/>
+  <path fill="#F4B459" d="M82.066 157.238L17.16 170.8l123.82-27.705z"/>
+  <path fill="#F4B459" d="M141.032 143.07L82.066 157.238 205.743 27.434z"/>
+  <path fill="url(#ruby-a)" d="M141.032 143.07l-69.114 124.375 50.826-35.195z"/>
+  <path fill="#FDE068" d="M71.918 267.445l-.002-110.207-54.756 13.562z"/>
+  <path fill="#F2B335" d="M17.16 170.8l-2.048 81.917 35.576-95.06z"/>
+  <path fill="#E0AA4E" d="M141.032 143.07l39.644 89.37-57.93.11z"/>
+  <path fill="#F3B538" d="M122.747 232.55l17.285-89.48-58.114 13.668z"/>
+</svg>
